@@ -1,2 +1,2 @@
 # kml-simplifier
-Application to simplifier kml documents for RFS navigation. 
+Application to simplify kml documents for RFS navigation. 
